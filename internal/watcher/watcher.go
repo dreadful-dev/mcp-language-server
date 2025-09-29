@@ -9,10 +9,10 @@ import (
 	"sync"
 	"time"
 
+	"github.com/dreadful-dev/mcp-language-server/internal/logging"
+	"github.com/dreadful-dev/mcp-language-server/internal/lsp"
+	"github.com/dreadful-dev/mcp-language-server/internal/protocol"
 	"github.com/fsnotify/fsnotify"
-	"github.com/isaacphi/mcp-language-server/internal/logging"
-	"github.com/isaacphi/mcp-language-server/internal/lsp"
-	"github.com/isaacphi/mcp-language-server/internal/protocol"
 )
 
 // Create a logger for the watcher component

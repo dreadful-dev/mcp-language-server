@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/isaacphi/mcp-language-server/integrationtests/tests/common"
+	"github.com/dreadful-dev/mcp-language-server/integrationtests/tests/common"
 )
 
 // PythonServerConfig defines configuration for a Python language server

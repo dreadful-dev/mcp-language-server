@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/isaacphi/mcp-language-server/integrationtests/tests/typescript/internal"
-	"github.com/isaacphi/mcp-language-server/internal/protocol"
+	"github.com/dreadful-dev/mcp-language-server/integrationtests/tests/typescript/internal"
+	"github.com/dreadful-dev/mcp-language-server/internal/protocol"
 )
 
 // TestDiagnosticFieldAnalysis analyzes what diagnostic fields are populated by language servers

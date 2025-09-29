@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/isaacphi/mcp-language-server/internal/lsp"
-	"github.com/isaacphi/mcp-language-server/internal/protocol"
+	"github.com/dreadful-dev/mcp-language-server/internal/lsp"
+	"github.com/dreadful-dev/mcp-language-server/internal/protocol"
 )
 
 // GetDocumentSymbols retrieves all symbols from a document with their hierarchical structure

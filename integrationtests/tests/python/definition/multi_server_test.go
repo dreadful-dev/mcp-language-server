@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/isaacphi/mcp-language-server/integrationtests/tests/python/internal"
-	"github.com/isaacphi/mcp-language-server/internal/tools"
+	"github.com/dreadful-dev/mcp-language-server/integrationtests/tests/python/internal"
+	"github.com/dreadful-dev/mcp-language-server/internal/tools"
 )
 
 // TestDefinitionAcrossServers tests definition tool behavior across multiple Python language servers
