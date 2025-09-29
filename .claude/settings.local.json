@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go build:*)",
+      "Bash(mkdir:*)",
+      "Bash(go test:*)",
+      "Bash(PATH=\"/Users/jake/go/bin:$PATH\" go test ./integrationtests/tests/typescript/document_symbols -v)",
+      "Bash(PATH=\"/Users/jake/go/bin:$PATH\" go test ./integrationtests/tests/go/diagnostics -v)",
+      "Bash(grep:*)",
+      "Bash(PATH=\"/Users/jake/go/bin:$PATH\" go test ./integrationtests/tests/python/definition -v)",
+      "Bash(PATH=\"/Users/jake/go/bin:$PATH\" go test ./integrationtests/tests/go/document_symbols -v)",
+      "Bash(PATH=\"/Users/jake/go/bin:$PATH\" go test ./integrationtests/tests/typescript/diagnostics -v)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

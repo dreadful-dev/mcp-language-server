@@ -1,0 +1,23 @@
+/TEST_OUTPUT/workspace/fixable_errors.ts
+Diagnostics in File: 6
+ERROR at L3:C10: Module '"./helper"' has no exported member 'UnusedImport'. (Source: typescript, Code: 2305)
+ERROR at L8:C3: Type 'number' is not assignable to type 'string'. (Source: typescript, Code: 2322)
+ERROR at L17:C7: Class 'TestClass' incorrectly implements interface 'TestInterface'.
+  Type 'TestClass' is missing the following properties from type 'TestInterface': requiredMethod, requiredProperty (Source: typescript, Code: 2420)
+HINT at L3:C1: 'UnusedImport' is declared but its value is never read. (Source: typescript, Code: 6133)
+HINT at L6:C7: 'unusedVariable' is declared but its value is never read. (Source: typescript, Code: 6133)
+HINT at L17:C7: 'TestClass' is declared but never used. (Source: typescript, Code: 6196)
+
+ 1|
+ 2|// File with various fixable errors
+ 3|import { UnusedImport } from './helper';
+ 4|
+ 5|function testFunction(): string {
+ 6|  let unusedVariable = "not used";
+ 7|  const missingType = 42; // Should be: const missingType: number = 42
+ 8|  return missingType; // Type error - returning number instead of string
+ 9|}
+...
+17|class TestClass implements TestInterface {
+18|  // Missing required property and method - should have code actions to add them
+19|}

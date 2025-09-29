@@ -1,0 +1,102 @@
+Workspace symbols matching 'main' (100 results):
+
+/TEST_OUTPUT/workspace/main.go L12:C6
+/TEST_OUTPUT/workspace/main.go L6:C6
+/TEST_OUTPUT/workspace/clean.go L22:C6
+/TEST_OUTPUT/workspace/types.go L28:C6
+/TEST_OUTPUT/workspace/clean.go L6:C6
+/TEST_OUTPUT/workspace/types.go L6:C6
+/TEST_OUTPUT/workspace/clean.go L25:C7
+/TEST_OUTPUT/workspace/clean.go L31:C6
+/TEST_OUTPUT/workspace/clean.go L28:C5
+/TEST_OUTPUT/workspace/clean.go L36:C6
+/TEST_OUTPUT/workspace/clean.go L17:C6
+/TEST_OUTPUT/workspace/helper.go L4:C6
+/TEST_OUTPUT/workspace/types.go L25:C7
+/TEST_OUTPUT/workspace/another_consumer.go L6:C6
+/TEST_OUTPUT/workspace/types.go L19:C6
+/TEST_OUTPUT/workspace/consumer.go L6:C6
+/TEST_OUTPUT/workspace/clean.go L8:C2
+/TEST_OUTPUT/workspace/types.go L7:C2
+/TEST_OUTPUT/workspace/clean.go L7:C2
+/TEST_OUTPUT/workspace/types.go L8:C2
+/TEST_OUTPUT/workspace/clean.go L12:C22
+/TEST_OUTPUT/workspace/types.go L9:C2
+/TEST_OUTPUT/workspace/types.go L14:C24
+/TEST_OUTPUT/workspace/types.go L37:C24
+/TEST_OUTPUT/workspace/types.go L31:C24
+/TEST_OUTPUT/workspace/types.go L10:C2
+/TEST_OUTPUT/workspace/types.go L21:C2
+/TEST_OUTPUT/workspace/types.go L20:C2
+/TEST_OUTPUT/workspace/clean.go L18:C2
+Function math.IsNaN (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/bits.go L34:C6
+Constant MaxInt (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/const.go L42:C2
+Constant MaxInt8 (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/const.go L44:C2
+Constant MaxInt16 (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/const.go L46:C2
+Constant MaxInt32 (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/const.go L48:C2
+Constant MaxInt64 (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/const.go L50:C2
+Method MapIter.Next (in reflect) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/reflect/map_swiss.go L346:C22
+Method Value.MapIndex (in reflect) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/reflect/map_swiss.go L146:C16
+Function math.Inf (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/bits.go L20:C6
+Constant SwissMapInt (in internal/goexperiment) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/goexperiment/exp_swissmap_on.go L8:C7
+Constant SyncHashTrieMapInt (in internal/goexperiment) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/goexperiment/exp_synchashtriemap_on.go L8:C7
+Constant SwissMapIndirectKey (in internal/abi) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/abi/map_swiss.go L49:C2
+Constant PCDATA_StackMapIndex (in internal/abi) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/abi/symtab.go L78:C2
+Constant SwissMapIndirectElem (in internal/abi) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/abi/map_swiss.go L50:C2
+Method maps.Iter.Next (in internal/runtime/maps) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/runtime/maps/table.go L674:C17
+Method Value.SetMapIndex (in reflect) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/reflect/map_swiss.go L407:C16
+Function math.IsInf (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/bits.go L46:C6
+Constant TCP_MAXWIN (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/zerrors_darwin_arm64.go L1029:C2
+Constant FuncID_runtime_main (in internal/abi) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/abi/symtab.go L60:C2
+Constant SYS_SHARED_REGION_MAP_AND_SLIDE_NP (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/zsysnum_darwin_arm64.go L353:C2
+Method OldMapType.IndirectKey (in internal/abi) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/abi/map_noswiss.go L40:C23
+Method OldMapType.IndirectElem (in internal/abi) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/abi/map_noswiss.go L43:C23
+Method SwissMapType.IndirectKey (in internal/abi) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/abi/map_swiss.go L59:C25
+Method SwissMapType.IndirectElem (in internal/abi) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/abi/map_swiss.go L62:C25
+Function math.Min (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/dim.go L76:C6
+Function math.Sin (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/sin.go L185:C6
+Function math.Asin (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/asin.go L20:C6
+Constant MaxUint (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/const.go L52:C2
+Constant MaxUint8 (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/const.go L53:C2
+Constant MaxLatin1 (in unicode) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/unicode/letter.go L13:C2
+Constant MaxUint16 (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/const.go L54:C2
+Constant MaxUint32 (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/const.go L55:C2
+Constant MaxUint64 (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/const.go L56:C2
+Constant MaxUintptr (in internal/runtime/math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/runtime/math/math.go L9:C7
+Method Time.MarshalBinary (in time) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/time/time.go L1510:C15
+Field MemStats.MSpanInuse (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/mstats.go L221:C2
+Field MemStats.MCacheInuse (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/mstats.go L228:C2
+Function atomic.AddInt32 (in sync/atomic) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/sync/atomic/doc.go L115:C6
+Function atomic.AddInt64 (in sync/atomic) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/sync/atomic/doc_64.go L42:C6
+Function atomic.AndInt32 (in sync/atomic) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/sync/atomic/doc.go L136:C6
+Function atomic.AndInt64 (in sync/atomic) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/sync/atomic/doc_64.go L58:C6
+Constant goexperiment.ArenasInt (in internal/goexperiment) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/goexperiment/exp_arenas_off.go L8:C7
+Constant math.MinInt (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/const.go L43:C2
+Constant math.MinInt8 (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/const.go L45:C2
+Constant math.MinInt16 (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/const.go L47:C2
+Constant math.MinInt32 (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/const.go L49:C2
+Constant math.MinInt64 (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/const.go L51:C2
+Variable Manichaean (in unicode) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/unicode/tables.go L5915:C2
+Variable Medefaidrin (in unicode) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/unicode/tables.go L5918:C2
+Constant MADV_WILLNEED (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/zerrors_darwin_arm64.go L634:C2
+Function FormatInt (in strconv) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/strconv/itoa.go L25:C6
+Function Remainder (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/remainder.go L38:C6
+Constant BPF_MAXINSNS (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/zerrors_darwin_arm64.go L115:C2
+Constant TCP_MAX_WINSHIFT (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/zerrors_darwin_arm64.go L1031:C2
+Constant SYS___MAC_GET_LINK (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/zsysnum_darwin_arm64.go L300:C2
+Constant SYS___MAC_SET_LINK (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/zsysnum_darwin_arm64.go L301:C2
+Field IfmaMsghdr.Index (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/ztypes_darwin_arm64.go L367:C2
+Field IfmaMsghdr2.Index (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/ztypes_darwin_arm64.go L377:C2
+Function math.Sinh (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/sinh.go L26:C6
+Function math.Asinh (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/asinh.go L40:C6
+Function math.Erfinv (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/erfinv.go L77:C6
+Function math.Sincos (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/sincos.go L16:C6
+Function math.Erfcinv (in math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/math/erfinv.go L127:C6
+Function math.MulUintptr (in internal/runtime/math) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/runtime/math/math.go L13:C6
+Constant BPF_MAJOR_VERSION (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/zerrors_darwin_arm64.go L113:C2
+Constant IP_MULTICAST_IFINDEX (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/zerrors_darwin_arm64.go L581:C2
+Constant SYS_SEM_WAIT_NOCANCEL (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/zsysnum_darwin_arm64.go L336:C2
+Constant SwissMapHashMightPanic (in internal/abi) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/abi/map_swiss.go L48:C2
+Method maps.Iter.Init (in internal/runtime/maps) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/runtime/maps/table.go L542:C17
+Method maps.Iter.Initialized (in internal/runtime/maps) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/runtime/maps/table.go L566:C17
+Method Matcher.ShouldPrint (in internal/bisect) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/bisect/bisect.go L341:C19

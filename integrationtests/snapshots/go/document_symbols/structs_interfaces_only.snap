@@ -1,0 +1,4 @@
+/TEST_OUTPUT/workspace/go/types.go
+
+Struct SharedStruct [L6:C6-L11:C2]
+Interface SharedInterface [L19:C6-L22:C2]

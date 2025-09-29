@@ -1,0 +1,15 @@
+/TEST_OUTPUT/workspace/typescript/main.ts
+
+Function main [L36:C1-L40:C2]
+Constant instance (in main) [L38:C9-L38:C35]
+Class TestClass [L14:C1-L24:C2]
+Constructor constructor (in TestClass) [L17:C3-L19:C4]
+Method method (in TestClass) [L21:C3-L23:C4]
+Property property (in TestClass) [L15:C3-L15:C20]
+Constant TestConstant [L33:C14-L33:C31]
+Function TestFunction [L2:C1-L5:C2]
+Interface TestInterface [L8:C1-L11:C2]
+Method method (in TestInterface) [L9:C3-L9:C18]
+Property property (in TestInterface) [L10:C3-L10:C20]
+Variable TestType [L27:C1-L27:C40]
+Constant TestVariable [L30:C14-L30:C43]

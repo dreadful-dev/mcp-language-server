@@ -1,0 +1,10 @@
+Workspace symbols matching 'Function' (8 results):
+
+/TEST_OUTPUT/workspace/clean.go L31:C6
+/TEST_OUTPUT/workspace/clean.go L36:C6
+/TEST_OUTPUT/workspace/helper.go L4:C6
+/TEST_OUTPUT/workspace/consumer.go L6:C6
+Field Frame.Function (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/symtab.go L47:C2
+Field FuncType.InCount (in internal/abi) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/abi/type.go L503:C2
+Struct neverCallThisFunction (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/stubs.go L279:C6
+Variable _cgo_set_context_function (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/cgo.go L30:C2

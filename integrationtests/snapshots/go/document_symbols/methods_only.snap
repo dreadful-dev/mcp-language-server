@@ -1,0 +1,5 @@
+/TEST_OUTPUT/workspace/go/types.go
+
+Method (*SharedStruct).Method [L14:C1-L16:C2]
+Method (*SharedStruct).Process [L31:C1-L34:C2]
+Method (*SharedStruct).GetName [L37:C1-L39:C2]

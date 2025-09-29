@@ -1,0 +1,12 @@
+Workspace Diagnostics Summary (from cache):
+Files with diagnostics: 2
+Total diagnostics: 2
+
+/TEST_OUTPUT/workspace/go.mod (1 diagnostics)
+  WARNINGS (1):
+    L5:C1: github.com/stretchr/testify is not used in this module (Source: go mod tidy)
+
+/TEST_OUTPUT/workspace/main.go (1 diagnostics)
+  ERRORS (1):
+    L9:C9: cannot use 3 (untyped int constant) as string value in return statement (Source: compiler, Code: IncompatibleAssign)
+

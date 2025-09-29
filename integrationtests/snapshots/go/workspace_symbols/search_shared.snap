@@ -1,0 +1,48 @@
+Workspace symbols matching 'Shared' (46 results):
+
+/TEST_OUTPUT/workspace/types.go L28:C6
+/TEST_OUTPUT/workspace/types.go L6:C6
+/TEST_OUTPUT/workspace/types.go L25:C7
+/TEST_OUTPUT/workspace/types.go L19:C6
+/TEST_OUTPUT/workspace/types.go L7:C2
+/TEST_OUTPUT/workspace/types.go L8:C2
+/TEST_OUTPUT/workspace/types.go L9:C2
+/TEST_OUTPUT/workspace/types.go L14:C24
+/TEST_OUTPUT/workspace/types.go L37:C24
+/TEST_OUTPUT/workspace/types.go L31:C24
+/TEST_OUTPUT/workspace/types.go L10:C2
+/TEST_OUTPUT/workspace/types.go L21:C2
+/TEST_OUTPUT/workspace/types.go L20:C2
+Constant MAP_SHARED (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/zerrors_darwin_arm64.go L648:C2
+Constant SYS_SHARED_REGION_CHECK_NP (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/zsysnum_darwin_arm64.go L223:C2
+Constant SYS_SHARED_REGION_MAP_AND_SLIDE_NP (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/zsysnum_darwin_arm64.go L353:C2
+Constant SO_REUSESHAREUID (in syscall) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/syscall/zerrors_darwin_arm64.go L979:C2
+Method sync.HashTrieMap.Delete (in internal/sync) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/sync/hashtriemap.go L359:C30
+Field MemStats.HeapReleased (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/mstats.go L169:C2
+Method sync.HashTrieMap.Load (in internal/sync) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/sync/hashtriemap.go L64:C30
+Method sync.HashTrieMap.LoadOrStore (in internal/sync) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/sync/hashtriemap.go L88:C30
+Method sync.HashTrieMap.LoadAndDelete (in internal/sync) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/sync/hashtriemap.go L309:C30
+Method HashTrieMap.CompareAndSwap (in internal/sync) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/sync/hashtriemap.go L280:C30
+Method HashTrieMap.CompareAndDelete (in internal/sync) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/sync/hashtriemap.go L368:C30
+/TEST_OUTPUT/workspace/clean.go L18:C2
+Field unsafeheader.Slice.Data (in internal/unsafeheader) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/unsafeheader/unsafeheader.go L23:C2
+/TEST_OUTPUT/workspace/clean.go L12:C22
+Field poolLocalInternal.shared (in sync) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/sync/pool.go L69:C2
+Field gcControllerState.heapReleased (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/mgcpacer.go L357:C2
+Method goroutineProfileStateHolder.CompareAndSwap (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/mprof.go L1365:C39
+Function syscall_hasWaitingReaders (in sync) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/sync/rwmutex.go L233:C6
+Field gcControllerState.heapMarked (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/mgcpacer.go L233:C2
+Method consistentHeapStats.read (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/mstats.go L849:C31
+Method traceSchedResourceState.readyNextGen (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/tracestatus.go L214:C35
+Method consistentHeapStats.unsafeRead (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/mstats.go L822:C31
+Function goschedguarded (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/proc.go L371:C6
+Method sync.HashTrieMap.find (in internal/sync) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/sync/hashtriemap.go L426:C30
+Field sync.HashTrieMap.seed (in internal/sync) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/sync/hashtriemap.go L27:C2
+Method sync.HashTrieMap.expand (in internal/sync) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/sync/hashtriemap.go L167:C30
+Field sync.HashTrieMap.inited (in internal/sync) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/internal/sync/hashtriemap.go L22:C2
+Function goschedguarded_m (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/proc.go L4184:C6
+Field traceSchedResourceState.statusTraced (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/tracestatus.go L187:C2
+Method traceSchedResourceState.setStatusTraced (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/tracestatus.go L227:C35
+Method traceSchedResourceState.statusWasTraced (in runtime) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/runtime/tracestatus.go L221:C35
+Function slices.heapSortOrdered (in slices) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/slices/zsortordered.go L40:C6
+Field os.fileWithoutReadFrom.noReadFrom (in os) at file:///Users/jake/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.0.darwin-arm64/src/os/file.go L180:C2
